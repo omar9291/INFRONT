@@ -44,7 +44,7 @@ Studio-Marke: Driftlab.
   sepia wird. Immer auch den Farbstich messen (Mittelwert R minus B ueber alle
   Rundgangbilder). Neutral liegt bei etwa +3, ab +15 sieht man den Stich.
 - Modellwechsel: denkende Arbeit auf Opus/hoher Effort, umsetzende auf
-  Sonnet/Auto. STOPP-Zeilen vor Diagnose/Planung und nach bestaetigtem Plan.
+  Sonnet/Auto. Claude nennt das passende Modell in einer Zeile und arbeitet sofort weiter.
 - Rueckfragen immer mit Auswahlmoeglichkeiten stellen (AskUserQuestion),
   nie als offene Textfrage.
 - Grundschleife vor Deko: erst die Kernschleife spielbar und geprueft,
@@ -52,8 +52,8 @@ Studio-Marke: Driftlab.
 - Nichts loeschen, nur ergaenzen — solange nichts kaputtgeht. Vor jeder
   ersetzenden Operation die zerstoerungsfreie Alternative suchen und
   ansprechen, wenn es keine gibt.
-- Phasen mit Stopps: nach jeder Phase anhalten, berichten, Pflicht-Pruefliste
-  abarbeiten, auf Go warten. Naechste Phase vorschlagen, nicht starten.
+- Phasen ohne Stopps: nach jeder Phase die Pflicht-Pruefliste abarbeiten, kurz berichten
+  und direkt weitermachen. Fragen nur bei echten Nutzer-Entscheidungen.
 - Git-Commit vor jeder inhaltlichen Aenderung, klare Beschreibung, kein
   Feature-Batching ohne Zwischen-Commits.
 - Risiko-Transparenz: technische Risiken (Performance, Lizenz, Architektur-
